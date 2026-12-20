@@ -1,0 +1,23 @@
+# data, models and outputs never go into git
+data/
+logs/
+*.npz
+*.npy
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.csv
+*.txt
+!requirements.txt
+frozen*/
+# secrets
+*.env
+.env*
+*.pem
+*.key
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
